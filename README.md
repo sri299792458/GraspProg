@@ -4,7 +4,7 @@
 
 Srinivas Kantha Reddy, Avinash Siravuru, Karthik Desingh
 
-[Interactive project page](https://rpm-lab-umn.github.io/graspprog/) · [Paper (PDF)](https://rpm-lab-umn.github.io/graspprog/paper.pdf) · [Robot videos](https://rpm-lab-umn.github.io/graspprog/#robot) · arXiv coming soon
+[Interactive project page](https://rpm-lab-umn.github.io/graspprog/) · [Paper (arXiv)](https://arxiv.org/abs/2612.50692) · [Robot videos](https://rpm-lab-umn.github.io/graspprog/#robot)
 
 Given a point cloud of an object, where could a robot put its fingers?
 GraspProg fits simple shapes to the points, samples grasps on those shapes and
